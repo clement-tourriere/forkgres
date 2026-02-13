@@ -1,0 +1,7 @@
+/target
+/.forkgres
+/.idea
+/.vscode
+*.db
+*.db-shm
+*.db-wal

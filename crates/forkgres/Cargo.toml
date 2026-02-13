@@ -1,0 +1,13 @@
+[package]
+name = "forkgres"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap = { version = "4.5.32", features = ["derive", "env"] }
+forkgres-core = { path = "../forkgres-core" }
+reqwest = { version = "0.12.14", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde.workspace = true
+serde_json.workspace = true
